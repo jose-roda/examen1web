@@ -14,8 +14,8 @@ class User extends Authenticatable implements MustVerifyEmail
     use HasFactory, Notifiable;
 
     /**
-     * The attributes that are mass assignable.
-     *
+     * The attributes that are mass assignab
+     * 
      * @var list<string>
      */
     protected $fillable = [
